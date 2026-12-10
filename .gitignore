@@ -1,0 +1,10 @@
+node_modules/
+helium-newtab/dist/
+*.zip
+# showcase videos are big; attach them to releases instead
+previews/**/*.mp4
+.claude/
+
+# Chrome Web Store materials stay local
+store/
+helium-newtab/dist-web
